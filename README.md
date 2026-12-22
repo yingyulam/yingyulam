@@ -45,9 +45,5 @@ My work included reducing data loading from over 10 minutes to a few seconds, in
 
 I'm always happy to connect with fellow developers, exchange ideas, and learn from others.
 
-### 🤝 Let's Connect
-
-I'm always happy to connect with fellow developers, exchange ideas, and learn from others.
-
 - 💼 [LinkedIn](https://www.linkedin.com/in/yingyulin1/)
 - 📧 [Email](mailto:yingyu.rain.lin@gmail.com)
